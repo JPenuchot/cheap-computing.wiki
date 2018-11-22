@@ -2,5 +2,10 @@ Singleboard computers are headless devices that often run on ARM processors. The
 
 You can use them as cheap home servers, media servers, seedboxes or homemade NAS, and some of them are actually suitable for desktop use and might even support Windows 10.
 
-- Raspberry Pi (Add links)
-- LattePanda (Add links)
+- [Raspberry Pi](https://www.raspberrypi.org/), $5-35
+
+Widespread singleboard computers, they come with integrated Wi-Fi, Bluetooth, a few USB ports and strong community support. Its ARMv7 CPU can easily run a lightweight desktop environment, a media server application or even run a Minecraft server if that's more your thing.
+
+- [LattePanda](https://www.lattepanda.com/)
+
+The LattePanda boards are equipped with proper x86 chips that can easily run Windows 10. They can run whatever your laptop may run, and the LattePanda Alpha even comes with the same CPU as Apple's MacBook, making it the only singleboard computer that can boot MacOS.
