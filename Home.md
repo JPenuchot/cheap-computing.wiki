@@ -4,3 +4,4 @@ Because most cheap computers suck, but some of these ideas might help you get on
 - [Components](https://github.com/JPenuchot/cheap-computing/wiki/Components)
 - [Singleboard computers](https://github.com/JPenuchot/cheap-computing/wiki/Singleboard-computers)
 - [Software](https://github.com/JPenuchot/cheap-computing/wiki/Software)
+- [Cheap hardware shops](https://github.com/JPenuchot/cheap-computing/wiki/Cheap-hardware-shops)
