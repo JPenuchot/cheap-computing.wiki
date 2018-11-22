@@ -1,0 +1,3 @@
+Companies often buy computers in bulk and use them over a short period (2~3 years). Luckily for you, these computers get sold somewhere for really cheap, and you can buy them. 
+
+- [Bargain Hardware](http://www.bargainhardware.co.uk/) (UK) - Deals on used workstations, servers (blades), network components, laptops...
